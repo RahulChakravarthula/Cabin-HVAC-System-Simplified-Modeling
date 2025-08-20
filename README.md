@@ -59,9 +59,12 @@ The model simulates cabin thermal dynamics under realistic environmental and ope
 - **Analysis Tools**: Parametric studies on solar load, ambient conditions, and airflow modes  
 
 ## Project Structure
+
+```
 ├── Thermalmodel.slx    # Main Simulink model
 ├──  Thermalmanagementmodel.m    # System parameters and configuration
 └── README.md                            # Project documentation
+```
 
 
 ## Applications
